@@ -1,0 +1,11 @@
+@SuperHero API-DotNet8_HostAddress = https://localhost:7115
+@SuperHero_API_DotNet8_HostAddress = http://localhost:5192
+
+GET {{SuperHero_API_DotNet8_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{SuperHero API-DotNet8_HostAddress}}/weatherforecast
+
+###
