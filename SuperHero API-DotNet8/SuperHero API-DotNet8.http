@@ -9,3 +9,12 @@ Accept: application/json
 GET {{SuperHero API-DotNet8_HostAddress}}/weatherforecast
 
 ###
+
+POST {{SuperHero API-DotNet8_HostAddress}}/api/superhero
+Content-Type: application/json
+
+{
+  //SuperHero
+}
+
+###
